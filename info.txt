@@ -1,0 +1,11 @@
+Nome: Harpa Hyper Login system
+
+descricao pt:
+A HARPA implementou sistemas quanticos para autenticacao em suas maquinas. Encontramos este prototipo e acreditamos que podemos recuperar a senha usada. Para isso precisamos de sua ajuda.
+
+descricao en:
+HARPA implemented quantum authentication systems for their machines. We found this prototype and believe it is possible to recover the password. We need your help.
+
+
+flag:
+CTF-BR{N0_mor3_LIn3aR_SysTeMs_to_SOlvePlz}
