@@ -180,8 +180,8 @@ def get_code(i,m,inverse):
             continue
         out.append(
             l.replace('anc[0]',f'{creg}[{i}]')\
-            .replace('b[0]',f'b[{2*m}]')\
-            .replace('b[1]',f'b[{2*m+1}]')\
+            .replace('b[0]',f'{breg}[{2*m}]')\
+            .replace('b[1]',f'{breg}[{2*m+1}]')\
             .strip()
             )
     return out
