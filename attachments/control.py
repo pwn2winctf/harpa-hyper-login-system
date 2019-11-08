@@ -26,7 +26,7 @@ def initial_state(s):
     return res/np.linalg.norm(res)
 
 def setup_state(vec):
-    out += ( 'initialize('
+    out = ( 'initialize('
             + ','.join('{:.9f}'.format(v) for v in vec)
             + ')'
             + ','.join('b[{}]'.format(j) for j in range(NBITS))
@@ -48,7 +48,7 @@ def main():
     keys = gen_keys(encode_string(pwd))
     states = get_states(gen_keys(encode_string(pwd)), otp)
 
-    for padding,state in zip(my_secrets.padding, states):
+    for kn,padding,state in zip(range(len(states)),my_secrets.padding, states):
         with open("converted_input.inc","w") as f:
             print(setup_state(initial_state(state + padding)))
             f.write(setup_state(initial_state(state + padding)))
